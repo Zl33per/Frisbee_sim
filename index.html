@@ -77,6 +77,22 @@
       </div>
     </div>
 
+    <div class="modal" id="exportModal" hidden>
+      <div class="modal__backdrop"></div>
+      <div class="modal__card">
+        <h3>导出格式</h3>
+        <p class="export-modal__hint">可直接导出 JSON，或选择 GIF / 视频后从头播放并按你的分叉选择录制导出。</p>
+        <div class="export-modal__options">
+          <button type="button" class="btn btn--secondary export-option" id="exportJsonOption">导出 JSON</button>
+          <button type="button" class="btn btn--primary export-option" id="exportGifOption">导出 GIF</button>
+          <button type="button" class="btn btn--primary export-option" id="exportVideoOption">导出视频</button>
+        </div>
+        <div class="modal__actions">
+          <button type="button" class="btn btn--secondary" id="exportCancel">取消</button>
+        </div>
+      </div>
+    </div>
+
     <nav class="dock">
       <div class="dock__inner glass">
         <div class="dock__row dock__row--teams">
